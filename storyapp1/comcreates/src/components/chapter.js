@@ -94,8 +94,7 @@ const Chapter = ({ chapter }) => {
           
 
           
-          <button onClick={handleClick}>Update Chapter</button>
-          <button onClick={handleDelete} style={{marginLeft:"100px", backgroundColor:"red", borderRadius:"5px"}}>delete</button>
+          
         </div>
       </div>
       :null}
