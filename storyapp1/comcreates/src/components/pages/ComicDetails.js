@@ -128,12 +128,12 @@ const chaptersSorted =chapterlist;
 
 
 
-<h1 className="seriesTitle">D-Man</h1>
+<h1 className="seriesTitle">Netherverse 20XX</h1>
 
 <div className="authorContainer">
 
 
-<h3 className="author">Author: v7 </h3>
+<h3 className="author">Author: v7_majin </h3>
   
 
 
